@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete your account | Cab Sarathi</title>
+  <meta name="description" content="How to delete your Cab Sarathi account and what happens to your data.">
+  <meta name="theme-color" content="#FFB703">
+  <link rel="canonical" href="https://cabsarathi.in/delete-account">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Delete your account | Cab Sarathi">
+  <meta property="og:description" content="How to delete your Cab Sarathi account and what happens to your data.">
+  <meta property="og:url" content="https://cabsarathi.in/delete-account">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Cab Sarathi home">
+        <img class="brand-logo" src="/assets/logo-wordmark.svg" alt="" width="183" height="30">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/#how-it-works">How it works</a>
+        <a href="/contact">Contact</a>
+        <a class="btn btn-primary btn-sm" href="#download">Get the app</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Account</span>
+        <h1>Delete your Cab Sarathi account</h1>
+        <p>Cab Sarathi is an app by Badhani Technologies. You can delete your account yourself in the app, or ask us here if you no longer have the app.</p>
+      </div>
+    </section>
+
+    <section class="legal">
+      <div class="container">
+        <article class="prose">
+          <h2 id="in-the-app">Delete it in the app</h2>
+          <ol>
+            <li>Open the Cab Sarathi app and log in.</li>
+            <li>Go to <strong>Profile</strong> and tap <strong>Delete account</strong>.</li>
+            <li>Read the notice and confirm.</li>
+          </ol>
+          <p>If you have an ongoing or upcoming ride, finish or cancel it first.</p>
+
+          <h2 id="without-the-app">Ask us to delete it</h2>
+          <p>Fill in this form with the mobile number you used for Cab Sarathi. Before deleting, we confirm the request on WhatsApp from our official number, so nobody else can delete your account. We usually complete it within 7 days.</p>
+        </article>
+
+        <form class="form-card" id="contact-form" data-api="https://api.cabsarathi.in/api/contact" data-topic="Delete my account" data-ok="We got your request. We will confirm it on WhatsApp before deleting your account." novalidate>
+          <h2>Request account deletion</h2>
+          <div class="form-grid">
+            <div class="field">
+              <label for="cf-name">Your name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="80">
+            </div>
+            <div class="field">
+              <label for="cf-phone">Registered mobile number</label>
+              <input id="cf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="15" pattern="[0-9+ ]{10,15}">
+            </div>
+            <div class="field">
+              <label for="cf-role">Account type</label>
+              <select id="cf-role" name="role">
+                <option>Rider</option>
+                <option>Driver</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="cf-message">Reason <span style="color:var(--muted-2);font-weight:400">(optional)</span></label>
+              <textarea id="cf-message" name="message" maxlength="1500" placeholder="Tell us why you are leaving, if you like."></textarea>
+            </div>
+            <div class="hp" aria-hidden="true">
+              <label for="cf-website">Website</label>
+              <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+          </div>
+          <p class="form-status" id="cf-status" role="status" aria-live="polite" hidden></p>
+          <div class="form-foot">
+            <small>We never ask for your OTP. Do not share it with anyone.</small>
+            <button class="btn btn-primary" type="submit">Send request</button>
+          </div>
+        </form>
+
+        <article class="prose">
+          <h2 id="what-happens">What happens to your data</h2>
+          <ul>
+            <li><strong>Right away:</strong> you are logged out on every device, your profile is no longer shown to anyone, and your mobile number is freed so it can be used for a new account.</li>
+            <li><strong>Kept for 180 days:</strong> your personal information (name, mobile number, email, profile photo and, for drivers, vehicle details, driving licence and RC) is moved to secure, restricted storage, as required under the IT Rules, 2021, for complaints, safety investigations and legal needs. It is not visible in the app.</li>
+            <li><strong>After 180 days:</strong> that information is erased permanently.</li>
+            <li><strong>Shared records:</strong> rides, chats, ratings, reports and SOS events you had with other people stay in their history. Mobile numbers you sent in chats are replaced with "Number removed".</li>
+          </ul>
+          <p>A driver who signed up but never completed the driver form, and has no rides or chats, is erased completely at once.</p>
+          <p>Questions? Write to <a href="mailto:support@cabsarathi.in">support@cabsarathi.in</a>. Read the full <a href="/privacy">Privacy Policy</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="Cab Sarathi home">
+            <img class="brand-logo" src="/assets/logo-wordmark-white.svg" alt="" width="183" height="30">
+          </a>
+          <p class="footer-about">Connecting riders directly with verified local taxi drivers. Fair fares, zero commission, safe travel.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="/about">About us</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/#drivers">For drivers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/privacy">Privacy policy</a></li>
+            <li><a href="/terms">Terms &amp; conditions</a></li>
+            <li><a href="/delete-account">Delete account</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact-col">
+          <h4>Get in touch</h4>
+          <ul class="footer-contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><a href="mailto:support@cabsarathi.in">support@cabsarathi.in</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Uttarakhand, India</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Cab Sarathi. All rights reserved.</span>
+        <nav aria-label="Legal">
+          <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
+          <a href="/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=2" defer></script>
+</body>
+</html>

@@ -81,6 +81,7 @@
   if (form) {
     var status = document.getElementById('cf-status');
     var submit = form.querySelector('button[type="submit"]');
+    var label = submit.textContent;
     var show = function (text, ok) {
       status.textContent = text;
       status.hidden = false;
@@ -98,9 +99,13 @@
         form.querySelector('#cf-phone').focus();
         return;
       }
+      var message = String(d.get('message') || '').trim();
+      if (form.dataset.topic) {
+        message = 'Please delete my Cab Sarathi account.' + (message ? ' Reason: ' + message : '');
+      }
       var body = {
         name: d.get('name'), phone: phone, email: email, role: d.get('role'),
-        topic: d.get('topic'), message: d.get('message'), website: d.get('website')
+        topic: form.dataset.topic || d.get('topic'), message: message, website: d.get('website')
       };
       submit.disabled = true;
       submit.textContent = 'Sending…';
@@ -115,7 +120,7 @@
         .then(function (r) {
           if (r.ok) {
             form.reset();
-            show('Thank you. We got your message and will get back to you soon.', true);
+            show(form.dataset.ok || 'Thank you. We got your message and will get back to you soon.', true);
           } else {
             show(r.json.message || 'Something went wrong. Please try again.', false);
           }
@@ -125,7 +130,7 @@
         })
         .then(function () {
           submit.disabled = false;
-          submit.textContent = 'Send message';
+          submit.textContent = label;
         });
     });
   }

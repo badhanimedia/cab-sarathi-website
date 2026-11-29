@@ -508,3 +508,6 @@ section { padding: 88px 0; }
   font-size: 12.5px; font-weight: 600; line-height: 1.5;
 }
 .verified-badge svg { width: 13px; height: 13px; }
+
+.legal .prose + .form-card { margin-top: 24px; }
+.legal .form-card + .prose { margin-top: 40px; }
