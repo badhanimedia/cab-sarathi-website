@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.cabsarathi.app",
+      "sha256_cert_fingerprints": [
+        "68:EF:73:0E:D8:81:9A:4F:FD:9E:8C:85:10:C8:D5:A3:EC:18:88:D4:3F:8C:6F:90:CC:6B:4E:68:58:AA:1E:3C",
+        "65:51:A2:D1:61:42:7D:47:21:79:7D:15:BC:C1:8F:A6:C3:01:4C:2C:E6:42:38:C2:C8:B0:C0:D3:F8:E5:88:0F",
+        "D1:EE:95:3B:55:E1:C9:91:42:36:9B:A3:D9:D1:30:E2:7D:8D:32:85:B1:46:70:29:12:29:0B:B2:4D:AA:00:D4"
+      ]
+    }
+  }
+]
